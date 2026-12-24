@@ -1,0 +1,32 @@
+{
+  "high": {
+    "Age": 24,
+    "MonthlyIncome": 2200,
+    "OverTime": "Yes",
+    "JobSatisfaction": 1,
+    "YearsAtCompany": 1,
+    "BusinessTravel": "Travel_Frequently",
+    "MaritalStatus": "Single",
+    "StockOptionLevel": 0
+  },
+  "low": {
+    "Age": 45,
+    "MonthlyIncome": 12000,
+    "OverTime": "No",
+    "JobSatisfaction": 4,
+    "YearsAtCompany": 15,
+    "MaritalStatus": "Married",
+    "StockOptionLevel": 1,
+    "TotalWorkingYears": 22,
+    "JobLevel": 4
+  },
+  "medium": {
+    "Age": 33,
+    "MonthlyIncome": 4500,
+    "OverTime": "Yes",
+    "JobSatisfaction": 2,
+    "YearsAtCompany": 2,
+    "BusinessTravel": "Travel_Frequently",
+    "DistanceFromHome": 20
+  }
+}
